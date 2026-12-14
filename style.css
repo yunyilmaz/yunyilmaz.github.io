@@ -16,3 +16,8 @@ h2 { font-size: 22px; margin: 32px 0 6px; }
 nav { margin-top: 28px; display: flex; gap: 22px; flex-wrap: wrap; }
 footer { margin-top: 40px; color: var(--sub); font-size: 14px; }
 ul { padding-left: 22px; }
+.game { display: flex; gap: 20px; align-items: center; text-decoration: none; color: inherit; margin-bottom: 16px; }
+.game img { width: 84px; height: 84px; border-radius: 20px; flex: none; box-shadow: 0 4px 12px rgba(0,0,0,.12); }
+.game h2 { margin: 0 0 4px; }
+.game p { margin: 0; color: var(--sub); }
+.game:hover { transform: translateY(-1px); }
